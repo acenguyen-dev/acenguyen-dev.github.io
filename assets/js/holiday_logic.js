@@ -34,6 +34,7 @@ const wish = {
     "dat_nguyen": "Chúc em Đạt hấp giáng sinh ấm áp, năm mới thắng lợi mới, bớt ẩy và lấy vợ luôn nhé =))) 💖",
     "hoat_nong": "Chúc em Hoạt hấp giáng sinh ấm áp, năm mới thắng lợi mới, bớt ẩy và lấy vợ luôn nhé =))) 💖",
     "duc_tran": "Chúc em Đức giáng sinh ấm áp, năm mới x2 mọi thứ, thật nhiều may mắn và sớm có người thương em nhé =))) 💖",
+    "cuong_ha": "Chúc em Cương giáng sinh ấm áp, năm mới x2 mọi thứ, thật nhiều may mắn và sớm có người thương em nhé =))) 💖",
     "nam_nghiem": "Chúc em Nam hấp giáng sinh ấm áp, năm mới thắng lợi mới, bớt ẩy và lấy vợ luôn nhé =))) 💖",
     "khanh_hoang": "Chúc em Khánh giáng sinh ấm áp, năm mới x2 mọi thứ, thật nhiều may mắn và sớm hái quả ngọt nha =))) 💖",
     "trung_dang": "Chúc em Trung hấp giáng sinh ấm áp, năm mới may mắn, thành công, có được công việc ổn định vui lòng mọi người thân yêu quý mến em nhen 💖",
@@ -49,6 +50,7 @@ const wish = {
     "dai_vuong": "Chúc bạn Đại Giáng sinh và năm mới ấm áp, sang năm mọi thứ đều gấp đôi, cả công việc lẫn tình duyên đều may mắn nha bro 💖",
     "thanh_lai": "Chúc bạn Thanh Again Giáng sinh và năm mới ấm áp, cả công việc lẫn tình duyên đều may mắn nha cậu 💖",
     "thanh_ha": "Chúc em Hà và bạn Thanh anh Giáng sinh và năm mới ấm áp, sang năm mọi thứ đều gấp đôi, sớm hái trái ngọt nha bro 💖",
+    "ha_my": "Chúc bạn My mòe Giáng sinh và năm mới ấm áp, cả công việc lẫn tình duyên đều may mắn nha cậu 💖",
     "insult": "Chú nên học trường sân khấu điện ảnh. Vì cái cách chú diễn khiến cháu cảm thấy còn chân thật hơn cả con người của chú, hãy nhớ rằng hoa thơm vì nhụy, người đáng quý vì đạo đức 😌",
     "de_mo": "Chúc bạn Giáng sinh và năm mới ấm áp, luôn là chính mình, tự tin tỏa sáng nhé 💖",
 }
@@ -181,6 +183,10 @@ if (viewer == "Đức Trần" || viewer == "Ghost Ryuki" || viewer == "Ryuki") {
     const wish_desc = document.getElementsByClassName("celebrate__description");
     wish_desc[0].innerHTML = wish.duc_tran
 }
+if (viewer == "Cương Hà" || viewer == "Cương" || viewer == "Cuong") {
+    const wish_desc = document.getElementsByClassName("celebrate__description");
+    wish_desc[0].innerHTML = wish.cuong_ha
+}
 if (viewer == "Nam Nghiêm" || viewer == "FBoy Gà 2k1") {
     const wish_desc = document.getElementsByClassName("celebrate__description");
     wish_desc[0].innerHTML = wish.nam_nghiem
@@ -260,6 +266,10 @@ if (viewer == "Thanh Lai" || viewer == "Thanh" || viewer == "Mon") {
 if (viewer == "Ha" || viewer == "Ha Nguyen") {
     const wish_desc = document.getElementsByClassName("celebrate__description");
     wish_desc[0].innerHTML = wish.thanh_ha
+}
+if (viewer == "Ha My" || viewer == "My") {
+    const wish_desc = document.getElementsByClassName("celebrate__description");
+    wish_desc[0].innerHTML = wish.ha_my
 }
 if (viewer == "Tony" || viewer == "Tony Nguyen" || viewer == "Tony Evening") {
     const wish_desc = document.getElementsByClassName("celebrate__description");
