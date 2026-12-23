@@ -51,6 +51,7 @@ const wish = {
     "thanh_lai": "Chúc bạn Thanh Again Giáng sinh và năm mới ấm áp, cả công việc lẫn tình duyên đều may mắn nha cậu 💖",
     "thanh_ha": "Chúc em Hà và bạn Thanh anh Giáng sinh và năm mới ấm áp, sang năm mọi thứ đều gấp đôi, sớm hái trái ngọt nha bro 💖",
     "ha_my": "Chúc bạn My mòe Giáng sinh và năm mới ấm áp, cả công việc lẫn tình duyên đều may mắn nha cậu 💖",
+    "nga": "Chúc em Nga Giáng sinh và năm mới ấm áp, chúc em 1 đời an yên, công việc lẫn tình duyên đều gặp thật nhiều may mắn nha 💖",
     "insult": "Chú nên học trường sân khấu điện ảnh. Vì cái cách chú diễn khiến cháu cảm thấy còn chân thật hơn cả con người của chú, hãy nhớ rằng hoa thơm vì nhụy, người đáng quý vì đạo đức 😌",
     "de_mo": "Chúc bạn Giáng sinh và năm mới ấm áp, luôn là chính mình, tự tin tỏa sáng nhé 💖",
 }
@@ -270,6 +271,10 @@ if (viewer == "Ha" || viewer == "Ha Nguyen") {
 if (viewer == "Ha My" || viewer == "My") {
     const wish_desc = document.getElementsByClassName("celebrate__description");
     wish_desc[0].innerHTML = wish.ha_my
+}
+if (viewer == "Nga" || viewer == "Hoang Nga") {
+    const wish_desc = document.getElementsByClassName("celebrate__description");
+    wish_desc[0].innerHTML = wish.nga
 }
 if (viewer == "Tony" || viewer == "Tony Nguyen" || viewer == "Tony Evening") {
     const wish_desc = document.getElementsByClassName("celebrate__description");
